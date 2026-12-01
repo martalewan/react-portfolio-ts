@@ -41,7 +41,7 @@ const AboutExperience = () => {
             </motion.div>
 
 
-            <div className="flex flex-col lg:flex-row gap-6 lg:gap-10 items-stretch">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-10 items-stretch">
                 {EXPERIENCES_DATA.map((item, index) => (
                     <motion.div key={index} variants={itemReveal} className="flex flex-1">
                         <ExperienceItem item={item} />

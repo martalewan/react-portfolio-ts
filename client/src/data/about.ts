@@ -1,5 +1,9 @@
 import { FiCode, FiLayers, FiZap, FiMusic } from "react-icons/fi";
 import {
+    SiClaude,
+    SiGithub,
+    SiGraphql,
+    SiTekton,
     SiRedux,
     SiTypescript,
     SiVitest,
@@ -23,6 +27,7 @@ import {
 } from "react-icons/di";
 
 import { TbBrandAdobeIndesign } from "react-icons/tb";
+import AmplitudeIcon from "../components/ui/AmplitudeIcon";
 
 
 export const ABOUT_PARAGRAPHS = [
@@ -91,6 +96,24 @@ export const ABOUT_HIGHLIGHTS = [
 ];
 
 export const EXPERIENCES_DATA = [
+    {
+        role: "Fullstack Engineer",
+        company: "Dailymotion",
+        location: "Paris",
+        period: "2026 — Present",
+        type: "Full-time",
+        description: "Building features for Dailymotion’s consumer video website using React, TypeScript, and GraphQL. Collaborating with designers and product owners to refine user flows and bring designs into production. Using Claude to explore implementation options, debug issues, and review code.",
+        tech: [
+            { icon: FaReact, name: "React" },
+            { icon: SiTypescript, name: "TypeScript" },
+            { icon: SiGraphql, name: "GraphQL" },
+            { icon: AmplitudeIcon, name: "Amplitude" },
+            { icon: SiFigma, name: "Figma" },
+            { icon: SiGithub, name: "GitHub" },
+            { icon: SiTekton, name: "Tekton" },
+            { icon: SiClaude, name: "Claude" },
+        ],
+    },
     {
         role: "Frontend Engineer",
         company: "Digiexam",

@@ -59,7 +59,7 @@ const ExperienceItem = ({ item }: Props) => {
             )}
 
             {item.tech && (
-                <div className="flex gap-3 pt-2 text-text-60 group-hover:text-accent">
+                <div className="flex flex-wrap gap-3 pt-2 text-text-60 group-hover:text-accent">
                     {item.tech.map((tech, i) => {
                         const Icon = tech.icon;
 
